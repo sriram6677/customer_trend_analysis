@@ -227,7 +227,7 @@ Kandula Sri Rama Jaswanth
 
 Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
 
-- GitHub: [Your GitHub Profile]
+- GitHub: https://github.com/sriram6677
 - LinkedIn: (https://www.linkedin.com/in/kandula-sri-rama-jaswanth-082308310/)
 
 ---
