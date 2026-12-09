@@ -125,10 +125,7 @@ The project successfully transformed raw data into structured information and ac
 - Generated a structured analytical report.
 - Created a professional presentation highlighting key findings.
 
-**Key Business Insights:**
-- [Add your first important finding]
-- [Add your second important finding]
-- [Add your third important finding]
+
 
 ## 📁 Project Structure
 
@@ -228,8 +225,7 @@ Kandula Sri Rama Jaswanth
 Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
 
 - GitHub: https://github.com/sriram6677
-- LinkedIn: (https://www.linkedin.com/in/kandula-sri-rama-jaswanth-082308310/)
-
+- LinkedIn: https://www.linkedin.com/in/sriramajaswanth/
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
